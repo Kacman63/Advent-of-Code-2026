@@ -1,0 +1,55 @@
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# JSON files
+*.json
+
+# Text files
+*.txt
+*.log
+*.csv
+
+# Build outputs
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+
+# Debug/build folders
+build/
+bin/
+dist/
+Debug/
+Release/
+out/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.idea/
+*.suo
+*.user
+*.code-workspace
+
+# Miscellaneous
+.cache/
+__pycache__/
+*.pyc
