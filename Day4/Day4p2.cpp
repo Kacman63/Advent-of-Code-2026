@@ -24,7 +24,6 @@ int main() {
     if(file.is_open()){
 
         while(file.get(barcode)){
-
             
             if(barcode == '\n' || barcode == '\r'){
                 continue;
@@ -45,7 +44,6 @@ int main() {
     clock_t end = clock();
     double elapsedTime = double(end - start) / CLOCKS_PER_SEC;
     calculateTimePassed(elapsedTime);
-
 
     return 0;
 }
@@ -71,8 +69,7 @@ int calculateInstructions(std::vector<char> barcode){
     for(int patternLength = 1; patternLength < barcode.size(); patternLength++){
         // Brute force with all patterns of every length up to the size of barcode
 
-        char pattern[patternLength];
-        std::fill_n(pattern, patternLength, '?');
+        std::vector<char> pattern(patternLength, '?');
         
         bool validPattern = true;
 
